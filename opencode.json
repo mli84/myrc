@@ -1,100 +1,24 @@
 {
-  "model": "magpie/trae-cn/glm-5.3-flash",
+  "model": "magpie/group/free",
   "$schema": "https://opencode.ai/config.json",
   "plugin": [
-    "opencode-gemini-auth@latest",
     "opencode-plugin-peers",
-    "oh-my-openagent@latest",
-    "@dietrichgebert/ponytail"
+    "oh-my-openagent@5.1.90",
+    "@dietrichgebert/ponytail",
+    "billion-context"
   ],
   "lsp": true,
   "compaction": {
-    "auto": true
+    "auto": false
   },
   "provider": {
     "magpie": {
-      "models": {
-        "auto/deepseek-v4.1-flash": {
-          "limit": {
-            "context": 1000000,
-            "output": 128000
-          },
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "name": "Deepseek-V4.1-Flash · routing group",
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            }
-          }
-        },
-        "auto/deepseek-v4.1-flash-max": {
-          "limit": {
-            "context": 1000000,
-            "output": 64000
-          },
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "name": "DeepSeek-V4.1-Flash (Max) · routing group",
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            },
-            "xhigh": {
-              "reasoningEffort": "xhigh"
-            }
-          }
-        },
-        "auto/glm-5.3-flash": {
-          "limit": {
-            "context": 1000000,
-            "output": 131072
-          },
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "name": "GLM-5.3-Flash · routing group",
-          "variants": {
-            "low": {
-              "reasoningEffort": "low"
-            },
-            "high": {
-              "reasoningEffort": "high"
-            }
-          }
-        }
-      },
       "name": "magpie",
       "npm": "@ai-sdk/openai-compatible",
       "options": {
         "apiKey": "magpie",
-        "baseURL": "http://127.0.0.1:3425/v1"
+        "baseURL": "http://127.0.0.1:3425/v1",
+        "setCacheKey": true
       }
     },
     "discovery": {
@@ -787,6 +711,40 @@
           }
         }
       }
+    }
+  },
+  "mcp": {
+    "magpie-memory": {
+      "type": "local",
+      "command": [
+        "/Applications/magpie.app/Contents/MacOS/magpie",
+        "mcp",
+        "memory"
+      ],
+      "enabled": true
+    },
+    "notion": {
+      "type": "local",
+      "enabled": false,
+      "command": [
+        "npx",
+        "-y",
+        "@notionhq/notion-mcp-server"
+      ],
+      "environment": {
+        "NOTION_TOKEN": "{env:NOTION_TOKEN}"
+      }
+    },
+    "pencil": {
+      "command": [
+        "/Users/midoll/.pencil/mcp/visual_studio_code/out/mcp-server-darwin-arm64",
+        "--app",
+        "visual_studio_code",
+        "--agent",
+        "openCodeCLI"
+      ],
+      "enabled": true,
+      "type": "local"
     }
   }
 }
