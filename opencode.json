@@ -29,162 +29,31 @@
         "apiKey": "{env:DISCOVERY_API_KEY}"
       },
       "models": {
-        "intern-s2": {
-          "name": "Intern-s2",
+        "deepseek-v4.1-flash-1017": {
+          "name": "deepseek-v4.1-flash",
           "stream": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
+          "variants": {
+            "low": {
+              "textVerbosity": "low",
+              "reasoningSummary": "auto",
+              "reasoningEffort": "low"
+            },
+            "medium": {
+              "textVerbosity": "low",
+              "reasoningSummary": "auto",
+              "reasoningEffort": "medium"
+            },
+            "high": {
+              "textVerbosity": "low",
+              "reasoningSummary": "auto",
+              "reasoningEffort": "high"
+            },
+            "none": {
+              "textVerbosity": "low",
+              "reasoningSummary": "auto",
+              "reasoningEffort": "none"
+            }
           },
-          "limit": {
-            "context": 200000,
-            "output": 65536
-          }
-        },
-        "Atria-Dawn-Preview": {
-          "name": "Atria-Dawn-Preview",
-          "stream": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 200000,
-            "output": 65536
-          }
-        },
-        "Agents-A1": {
-          "name": "Agents-A1",
-          "stream": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 200000,
-            "output": 65536
-          }
-        },
-        "deepseek-v4-flash-0731": {
-          "name": "deepseek-v4-flash-0731",
-          "stream": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 200000,
-            "output": 65536
-          }
-        },
-        "deepseek-v4-flash-vision": {
-          "name": "deepseek-v4-flash-vision",
-          "stream": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 200000,
-            "output": 65536
-          }
-        },
-        "deepseek-v4-pro-0813": {
-          "name": "deepseek-v4-pro-0813",
-          "stream": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 200000,
-            "output": 65536
-          }
-        },
-        "glm-5.3": {
-          "name": "glm-5.3",
-          "stream": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 200000,
-            "output": 65536
-          }
-        },
-        "kimi-k2.6": {
-          "name": "kimi-k2.6",
-          "stream": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 200000,
-            "output": 65536
-          }
-        },
-        "minimax-m3": {
-          "name": "minimax-m3",
-          "stream": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 200000,
-            "output": 65536
-          }
-        },
-        "qwen3.8-27b": {
-          "name": "qwen3.8-27b",
-          "stream": true,
           "modalities": {
             "input": [
               "text",
@@ -390,8 +259,8 @@
             "output": 65536
           }
         },
-        "glm-5.2": {
-          "name": "Glm 5.2",
+        "glm-5.3": {
+          "name": "Glm 5.3",
           "stream": true,
           "variants": {
             "low": {
@@ -475,36 +344,6 @@
         }
       },
       "models": {
-        "agnes-2.5-flash": {
-          "name": "agnes-2.5-flash",
-          "stream": true,
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "options": {
-            "stream": true,
-            "reasoningEffort": "high",
-            "textVerbosity": "low",
-            "reasoningSummary": "auto",
-            "include": [
-              "reasoning.encrypted_content"
-            ],
-            "thinking": {
-              "type": "enabled",
-              "budgetTokens": 16000
-            }
-          },
-          "limit": {
-            "context": 200000,
-            "output": 65536
-          }
-        },
         "agnes-3.0-flash": {
           "name": "agnes-3.0-flash",
           "stream": true,
@@ -743,7 +582,7 @@
         "--agent",
         "openCodeCLI"
       ],
-      "enabled": true,
+      "enabled": false,
       "type": "local"
     }
   }

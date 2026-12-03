@@ -27,17 +27,17 @@
             "model": "sensenova/sensenova-6.8-flash-lite",
             "reasoning": "high"
           },
-          "discovery/Agents-A1",
+          "discovery/deepseek-v4.1-flash-1017",
           {
-            "model": "opencode/deepseek-v4.1-flash-free",
+            "model": "opencode/flint-40b-free",
+            "reasoning": "medium"
+          },
+          {
+            "model": "amd/GLM-5.3-Flash",
             "reasoning": "high"
           },
           {
             "model": "nvidia/z-ai/glm-5.3-flash",
-            "reasoning": "high"
-          },
-          {
-            "model": "amd/GLM-5.3-Flash",
             "reasoning": "high"
           }
         ]
@@ -46,15 +46,14 @@
         "model": "sensenova/deepseek-flash",
         "reasoning": "high",
         "fallback_models": [
-          "agnes/agnes-3.0-flash",
-          "discovery/deepseek-v4-pro-0813",
+          "discovery/deepseek-v4.1-flash-1017",
           {
-            "model": "opencode-go/deepseek-v4.1-flash",
-            "reasoning": "high"
+            "model": "opencode/deepseek-v4.1-flash-free",
+            "reasoning": "max"
           },
           {
             "model": "amd/DeepSeek-V4.1-Flash",
-            "reasoning": "high"
+            "reasoning": "xhigh"
           },
           {
             "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
@@ -63,24 +62,26 @@
         ]
       },
       "atlas": {
-        "model": "discovery/glm-5.3",
+        "model": "discovery/deepseek-v4.1-flash-1017",
         "fallback_models": [
-          "agnes/agnes-3.0-flash",
-          "sensenova/kimi-k3",
-          "opencode/big-pickle",
           {
-            "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b"
+            "model": "opencode/deepseek-v4.1-flash-free",
+            "reasoning": "high"
+          },
+          {
+            "model": "amd/DeepSeek-V4.1-Flash",
+            "reasoning": "high"
+          },
+          {
+            "model": "nvidia/moonshotai/kimi-k3.1-pro",
+            "reasoning": "high"
           }
         ]
       },
       "hephaestus": {
-        "model": "discovery/kimi-k2.6",
+        "model": "opencode/deepseek-v4.1-flash-free",
+        "reasoning": "high",
         "fallback_models": [
-          "agnes/agnes-3.0-flash",
-          {
-            "model": "sensenova/glm-5.2",
-            "reasoning": "high"
-          },
           {
             "model": "opencode/flint-40b-free",
             "reasoning": "xhigh"
@@ -96,11 +97,10 @@
         ]
       },
       "oracle": {
-        "model": "sensenova/glm-5.2",
+        "model": "sensenova/glm-5.3",
         "reasoning": "high",
         "fallback_models": [
-          "agnes/agnes-3.0-flash",
-          "discovery/deepseek-v4-pro-0813",
+          "discovery/deepseek-v4.1-flash-1017",
           {
             "model": "opencode/deepseek-v4.1-flash-free",
             "reasoning": "high"
@@ -119,53 +119,49 @@
         "model": "agnes/agnes-3.0-flash",
         "fallback_models": [
           {
-            "model": "sensenova/deepseek-flash",
+            "model": "sensenova/sensenova-6.8-flash-lite",
             "reasoning": "high"
           },
-          "discovery/minimax-m3",
           {
-            "model": "opencode/deepseek-v4.1-flash-free",
+            "model": "opencode/seaglass-alpha-free",
             "reasoning": "high"
+          },
+          {
+            "model": "amd/Qwen3.8-27B",
+            "reasoning": "medium"
           },
           {
             "model": "nvidia/z-ai/glm-5.3-flash",
-            "reasoning": "high"
-          },
-          {
-            "model": "amd/GLM-5.3-Flash",
             "reasoning": "high"
           }
         ]
       },
       "explore": {
-        "model": "agnes/agnes-2.5-flash",
+        "model": "sensenova/sensenova-6.8-flash-lite",
+        "reasoning": "high",
+        "fallback_models": [
+          "discovery/deepseek-v4.1-flash-1017",
+          "opencode/nemotron-3.5-lightning-free",
+          {
+            "model": "amd/GLM-5.3-Flash",
+            "reasoning": "high"
+          },
+          "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
+        ]
+      },
+      "librarian": {
+        "model": "agnes/agnes-3.0-flash",
         "fallback_models": [
           {
             "model": "sensenova/sensenova-6.8-flash-lite",
             "reasoning": "high"
           },
-          "discovery/Agents-A1",
-          "opencode/nemotron-3.5-lightning-free",
           {
-            "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
-          },
-          "opencode/mimo-v2.6-flash-free"
-        ]
-      },
-      "librarian": {
-        "model": "sensenova/deepseek-flash",
-        "reasoning": "high",
-        "fallback_models": [
-          "agnes/agnes-3.0-flash",
-          "discovery/intern-s2",
-          {
-            "model": "opencode/deepseek-v4.1-flash-free",
+            "model": "opencode/seaglass-alpha-free",
             "reasoning": "high"
           },
-          {
-            "model": "amd/DeepSeek-V4-Flash",
-            "reasoning": "high"
-          }
+          "amd/MiniCPM5-2B",
+          "nvidia/thinkingmachines/inkling-2-small"
         ]
       },
       "multimodal-looker": {
@@ -175,41 +171,21 @@
             "model": "sensenova/sensenova-6.8-flash-lite",
             "reasoning": "high"
           },
-          "discovery/intern-s2",
-          {
-            "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b"
-          },
+          "discovery/deepseek-v4.1-flash-1017",
           {
             "model": "opencode/nemotron-3.5-super-vl-free",
-            "reasoning": "medium"
+            "reasoning": "high"
           },
           "amd/MiMo-V2.6-Flash",
-          {
-            "model": "amd/Qwen3.8-27B",
-            "reasoning": "medium"
-          },
-          {
-            "model": "nvidia/stepfun-ai/step-5-preview",
-            "reasoning": "medium"
-          }
+          "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b"
         ]
       },
       "sisyphus-junior": {
-        "model": "discovery/qwen3.8-27b",
+        "model": "opencode/big-pickle",
         "fallback_models": [
-          "agnes/agnes-2.5-flash",
-          {
-            "model": "sensenova/deepseek-flash",
-            "reasoning": "high"
-          },
-          {
-            "model": "opencode/flint-40b-free",
-            "reasoning": "medium"
-          },
-          {
-            "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
-          },
-          "amd/MiMo-V2.6-Flash"
+          "opencode/iceman-free",
+          "amd/Inkling-2-Mini",
+          "nvidia/poolside/laguna-xs-2.1"
         ]
       }
     },
@@ -221,29 +197,32 @@
             "model": "sensenova/sensenova-6.8-flash-lite",
             "reasoning": "high"
           },
-          "discovery/Atria-Dawn-Preview",
           {
             "model": "opencode/nemotron-3.5-super-vl-free",
             "reasoning": "medium"
           },
-          "amd/MiMo-V2.6-Flash",
           {
-            "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b"
+            "model": "amd/Qwen3.8-27B",
+            "reasoning": "medium"
+          },
+          {
+            "model": "nvidia/stepfun-ai/step-5-preview",
+            "reasoning": "high"
           }
         ]
       },
       "artistry": {
-        "model": "agnes/agnes-2.5-flash",
+        "model": "amd/Qwen3.8-27B",
+        "reasoning": "medium",
         "fallback_models": [
+          "amd/Gemma-4-31B-IT",
           {
-            "model": "sensenova/kimi-k3",
+            "model": "nvidia/z-ai/glm-5.3-flash",
             "reasoning": "high"
           },
-          "discovery/minimax-m3",
-          "opencode/big-pickle",
           {
-            "model": "amd/Qwen3.8-27B",
-            "reasoning": "medium"
+            "model": "nvidia/mistralai/mistral-large-4-1t-a52b",
+            "reasoning": "high"
           }
         ]
       },
@@ -251,11 +230,51 @@
         "model": "sensenova/kimi-k3",
         "reasoning": "high",
         "fallback_models": [
-          "agnes/agnes-3.0-flash",
-          "discovery/deepseek-v4-pro-0813",
-          "discovery/glm-5.3",
+          "discovery/deepseek-v4.1-flash-1017",
           {
             "model": "opencode/deepseek-v4.1-flash-free",
+            "reasoning": "max"
+          },
+          {
+            "model": "amd/DeepSeek-V4.1-Flash",
+            "reasoning": "xhigh"
+          },
+          {
+            "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+            "reasoning": "high"
+          }
+        ]
+      },
+      "deep": {
+        "model": "sensenova/glm-5.3",
+        "reasoning": "high",
+        "fallback_models": [
+          "discovery/deepseek-v4.1-flash-1017",
+          {
+            "model": "opencode/deepseek-v4.1-flash-free",
+            "reasoning": "max"
+          },
+          {
+            "model": "amd/DeepSeek-V4.1-Flash",
+            "reasoning": "xhigh"
+          },
+          {
+            "model": "nvidia/moonshotai/kimi-k3.1-pro",
+            "reasoning": "high"
+          }
+        ]
+      },
+      "deep-high": {
+        "model": "sensenova/deepseek-flash",
+        "reasoning": "high",
+        "fallback_models": [
+          "discovery/deepseek-v4.1-flash-1017",
+          {
+            "model": "opencode/deepseek-v4.1-flash-free",
+            "reasoning": "max"
+          },
+          {
+            "model": "opencode-go/deepseek-v4.1-flash",
             "reasoning": "max"
           },
           {
@@ -269,14 +288,9 @@
         ]
       },
       "deep-low": {
-        "model": "sensenova/deepseek-flash",
+        "model": "opencode/deepseek-v4.1-flash-free",
         "reasoning": "high",
         "fallback_models": [
-          "agnes/agnes-3.0-flash",
-          {
-            "model": "opencode/deepseek-v4.1-flash-free",
-            "reasoning": "high"
-          },
           {
             "model": "opencode/flint-40b-free",
             "reasoning": "medium"
@@ -285,147 +299,93 @@
             "model": "amd/DeepSeek-V4-Flash",
             "reasoning": "high"
           },
-          {
-            "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-            "reasoning": "medium"
-          }
-        ]
-      },
-      "deep-high": {
-        "model": "discovery/deepseek-v4-pro-0813",
-        "fallback_models": [
-          "agnes/agnes-3.0-flash",
-          {
-            "model": "sensenova/kimi-k3",
-            "reasoning": "high"
-          },
-          "discovery/glm-5.3",
-          {
-            "model": "opencode/deepseek-v4.1-flash-free",
-            "reasoning": "max"
-          },
-          {
-            "model": "amd/DeepSeek-V4.1-Flash",
-            "reasoning": "xhigh"
-          },
-          {
-            "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-            "reasoning": "high"
-          }
+          "nvidia/nvidia/nemotron-3.5-bolt-e4b"
         ]
       },
       "quick": {
-        "model": "agnes/agnes-2.5-flash",
+        "model": "agnes/agnes-3.0-flash",
         "fallback_models": [
           {
             "model": "sensenova/sensenova-6.8-flash-lite",
             "reasoning": "high"
           },
-          "discovery/Agents-A1",
-          "opencode/nemotron-3.5-lightning-free",
-          {
-            "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
-          },
-          {
-            "model": "amd/GLM-5.3-Flash",
-            "reasoning": "high"
-          }
+          "opencode/iceman-free",
+          "amd/MiniCPM5-2B",
+          "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
         ]
       },
       "unspecified-high": {
-        "model": "sensenova/deepseek-flash",
+        "model": "amd/DeepSeek-V4.1-Flash",
         "reasoning": "high",
         "fallback_models": [
-          "agnes/agnes-3.0-flash",
-          "discovery/deepseek-v4-pro-0813",
           {
-            "model": "opencode-go/deepseek-v4.1-flash",
-            "reasoning": "max"
-          },
-          {
-            "model": "opencode/deepseek-v4.1-flash-free",
+            "model": "nvidia/moonshotai/kimi-k3.1-pro",
             "reasoning": "high"
           },
           {
-            "model": "amd/DeepSeek-V4.1-Flash",
+            "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
             "reasoning": "high"
           }
         ]
       },
       "unspecified-low": {
-        "model": "agnes/agnes-2.5-flash",
+        "model": "amd/GLM-5.3-Flash",
+        "reasoning": "high",
         "fallback_models": [
           {
-            "model": "sensenova/deepseek-v4-flash",
+            "model": "nvidia/z-ai/glm-5.3-flash",
             "reasoning": "high"
           },
-          "discovery/qwen3.8-27b",
-          "opencode/big-pickle",
-          {
-            "model": "opencode/deepseek-v4.1-flash-free",
-            "reasoning": "high"
-          },
-          {
-            "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
-          }
+          "nvidia/poolside/laguna-xs-2.1"
         ]
       },
       "writing": {
         "model": "agnes/agnes-3.0-flash",
         "fallback_models": [
           {
-            "model": "sensenova/glm-5.2",
+            "model": "sensenova/glm-5.3",
             "reasoning": "high"
           },
-          "discovery/Agents-A1",
-          "opencode/big-pickle",
           {
-            "model": "opencode/flint-40b-free",
-            "reasoning": "medium"
+            "model": "opencode/seaglass-alpha-free",
+            "reasoning": "high"
           },
           {
             "model": "amd/GLM-5.3-Flash",
+            "reasoning": "high"
+          },
+          {
+            "model": "nvidia/mistralai/mistral-large-4-1t-a52b",
             "reasoning": "high"
           }
         ]
       },
       "git": {
-        "model": "sensenova/deepseek-v4-flash",
+        "model": "opencode/flint-40b-free",
         "reasoning": "high",
         "fallback_models": [
-          "agnes/agnes-2.5-flash",
-          "discovery/deepseek-v4-pro-0813",
-          {
-            "model": "opencode/deepseek-v4.1-flash-free",
-            "reasoning": "high"
-          },
-          {
-            "model": "opencode-go/deepseek-v4.1-flash",
-            "reasoning": "high"
-          },
           {
             "model": "amd/DeepSeek-V4-Flash",
             "reasoning": "high"
-          }
+          },
+          "nvidia/nvidia/nemotron-3.5-bolt-e4b"
         ]
       },
       "general": {
-        "model": "discovery/glm-5.3",
+        "model": "discovery/deepseek-v4.1-flash-1017",
         "fallback_models": [
-          "agnes/agnes-3.0-flash",
-          {
-            "model": "sensenova/deepseek-v4-flash",
-            "reasoning": "high"
-          },
-          "discovery/intern-s2",
-          "discovery/Atria-Dawn-Preview",
-          "discovery/kimi-k2.6",
           "opencode/mimo-v2.6-flash-free",
+          "opencode/hy4-flash-free",
+          "amd/Hy4-flash",
           {
-            "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+            "model": "amd/Qwen3.8-Flash-Next",
             "reasoning": "medium"
           },
-          "amd/MiMo-V2.6-Flash"
+          "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+          {
+            "model": "nvidia/minimaxai/minimax-m3.1-flash",
+            "reasoning": "high"
+          }
         ]
       }
     },
@@ -443,14 +403,12 @@
       "modelConcurrency": {
         "opencode-go/deepseek-v4.1-flash": 1,
         "sensenova/deepseek-flash": 1,
-        "sensenova/deepseek-v4-flash": 1,
-        "sensenova/glm-5.2": 1,
+        "sensenova/glm-5.3": 1,
         "sensenova/kimi-k3": 1,
-        "discovery/deepseek-v4-pro-0813": 1,
-        "discovery/glm-5.3": 1,
-        "discovery/kimi-k2.6": 1,
-        "discovery/minimax-m3": 1,
-        "discovery/qwen3.8-27b": 1
+        "discovery/deepseek-v4.1-flash-1017": 1,
+        "opencode/deepseek-v4.1-flash-free": 1,
+        "amd/DeepSeek-V4.1-Flash": 1,
+        "nvidia/nvidia/nemotron-3-ultra-550b-a55b": 1
       }
     },
     "runtime_fallback": {
