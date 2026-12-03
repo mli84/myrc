@@ -36,13 +36,9 @@
 #sensenova/glm-5.3 (low/high/max)
 #sensenova/kimi-k3 (low/medium/high/max)
 
-#agnes/agnes-2.5-flash
 #agnes/agnes-3.0-flash
 
 #discovery/deepseek-v4.1-flash-1017
-#discovery/glm-5.3
-#discovery/kimi-k3.1-pro
-#discovery/qwen3.8-27b
 
 # 代理 / amd 免费（已实测）
 #amd/GLM-5.3-Flash (low/high/max)
